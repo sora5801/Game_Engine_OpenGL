@@ -1,0 +1,13 @@
+﻿  Application.cpp
+  Camera.cpp
+  Input.cpp
+  Mesh.cpp
+  Renderer.cpp
+  Shader.cpp
+  Window.cpp
+  SandboxLayer.cpp
+  main.cpp
+  Generating Code...
+  Game_Engine_OpenGL.vcxproj -> C:\Users\sora5\source\repos\Game_Engine_OpenGL\x64\Debug\Game_Engine_OpenGL.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.
